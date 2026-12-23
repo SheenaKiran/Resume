@@ -1,4 +1,11 @@
 // mobile nav
+  document.querySelectorAll('a[href$="Resume.pdf"], a[href*="Resume.pdf?"]').forEach(link => {
+    link.addEventListener('click', () => {
+      link.href = `Resume.pdf?download=${Date.now()}`;
+      link.setAttribute('download', 'Sheena-N-Resume.pdf');
+    });
+  });
+
   const navToggle = document.getElementById('navToggle');
   const navLinks = document.getElementById('navLinks');
   navToggle.addEventListener('click', () => navLinks.classList.toggle('open'));
